@@ -152,7 +152,7 @@ void main(void)
         printk("Erro: LED GPIO não pronto.\n");
         return;
     }
-    gpio_pin_configure_dt(&ledc, GPIO_OUTPUT_INACTIVE);  // ← fix principal
+    gpio_pin_configure_dt(&ledc, GPIO_OUTPUT_INACTIVE);  
     if (!device_is_ready(button.port)) {
         printk("Erro: Button GPIO não pronto.\n");
         return;
